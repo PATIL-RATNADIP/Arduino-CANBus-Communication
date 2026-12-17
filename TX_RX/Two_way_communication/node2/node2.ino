@@ -1,6 +1,6 @@
 
 
-//communicatio from node 1
+//communication from node 2
 
 #include <SPI.h>
 #include <mcp_can.h>
