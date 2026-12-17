@@ -4,7 +4,7 @@
 
 **Design and Implementation of a Two-Way CAN Bus Communication System Using Arduino Mega**\
 Submitted by **Ratnadip Sanjay Patil**\
-Department of Electrical Engineering, **AISSMS IOIT, Pune**
+Department of Electrical Engineering
 
 ---
 
